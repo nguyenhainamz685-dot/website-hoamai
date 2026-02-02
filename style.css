@@ -1,0 +1,72 @@
+/* ===== TOÀN TRANG ===== */
+body {
+font-family: Arial, Helvetica, sans-serif;
+background-color: #F6E6E8; /* nền nâu hồng */
+margin: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+background-color: #C58C8C;
+text-align: center;
+padding: 25px;
+color: #4B2E2E;
+}
+
+/* ===== MENU ===== */
+nav {
+background-color: #E4B7B7;
+text-align: center;
+padding: 12px;
+}
+
+nav a {
+text-decoration: none;
+font-weight: bold;
+color: #4B2E2E;
+margin: 0 15px;
+}
+
+nav a:hover {
+color: #8B3A3A;
+}
+
+/* ===== KHUNG BỐ CỤC ===== */
+.box {
+background-color: #FFFDFD;
+max-width: 900px;
+margin: 30px auto;
+padding: 30px;
+border-radius: 18px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== NỘI DUNG ===== */
+.container p {
+line-height: 1.8;
+margin-bottom: 15px;
+color: #4B2E2E;
+}
+
+.container ul {
+margin-left: 20px;
+line-height: 1.8;
+}
+
+/* ===== ẢNH ===== */
+img {
+display: block;
+margin: 20px auto;
+width: 300px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ===== FOOTER ===== */
+footer {
+background-color: #C58C8C;
+text-align: center;
+padding: 15px;
+color: #4B2E2E;
+margin-top: 40px;
+}
